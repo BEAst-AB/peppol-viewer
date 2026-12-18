@@ -7,195 +7,195 @@
   </Namespaces>
   <WindowTitle>Transport Execution Plan</WindowTitle>
   <PageTitle>Transport Execution Plan</PageTitle>
-  <DocumentTitle>/*:TransportExecutionPlan/cbc:ID/text()</DocumentTitle>
+  <DocumentTitle>//*:TransportExecutionPlan/cbc:ID/text()</DocumentTitle>
   <TranslationXmlFile>dictionary.xml</TranslationXmlFile>
   <Section>
     <Fields>
       <Form title="Transport execution plan">
         <Field>
           <Name>Profile</Name>
-          <Expr>/*:TransportExecutionPlan/cbc:ProfileID/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cbc:ProfileID/text()</Expr>
         </Field>
         <Field>
           <Name>Profile execution ID</Name>
-          <Expr>/*:TransportExecutionPlan/cbc:ProfileExecutionID/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cbc:ProfileExecutionID/text()</Expr>
         </Field>
         <Field>
           <Name>Status</Name>
-          <Expr>/*:TransportExecutionPlan/cbc:DocumentStatusCode/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cbc:DocumentStatusCode/text()</Expr>
         </Field>
         <Field>
           <Name>Transport user remarks</Name>
-          <Expr>/*:TransportExecutionPlan/cbc:TransportUserRemarks/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cbc:TransportUserRemarks/text()</Expr>
         </Field>
         <Field>
           <Name>Transport service provider remarks</Name>
-          <Expr>/*:TransportExecutionPlan/cbc:TransportServiceProviderRemarks/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cbc:TransportServiceProviderRemarks/text()</Expr>
         </Field>
       </Form>
       <Key>
         <Field>
           <Name>Issue date</Name>
-          <Expr>/*:TransportExecutionPlan/cbc:IssueDate/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Issue time</Name>
-          <Expr>/*:TransportExecutionPlan/cbc:IssueTime/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cbc:IssueTime/text()</Expr>
         </Field>
       </Key>
       <Form title="Transport services">
         <Field>
           <Name>Main service code</Name>
-          <Expr>/*:TransportExecutionPlan/cac:MainTransportationService/cbc:TransportServiceCode/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:MainTransportationService/cbc:TransportServiceCode/text()</Expr>
         </Field>
         <Field>
           <Name>Main service description</Name>
-          <Expr>/*:TransportExecutionPlan/cac:MainTransportationService/cbc:TransportationServiceDescription/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:MainTransportationService/cbc:TransportationServiceDescription/text()</Expr>
         </Field>
         <Field>
           <Name>Additional service codes</Name>
-          <Expr>/*:TransportExecutionPlan/cac:AdditionalTransportationService/cbc:TransportServiceCode/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:AdditionalTransportationService/cbc:TransportServiceCode/text()</Expr>
         </Field>
         <Field>
           <Name>Additional service descriptions</Name>
-          <Expr>/*:TransportExecutionPlan/cac:AdditionalTransportationService/cbc:TransportationServiceDescription/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:AdditionalTransportationService/cbc:TransportationServiceDescription/text()</Expr>
         </Field>
       </Form>
       <Form title="Request reference">
         <Field>
           <Name>Request ID</Name>
-          <Expr>/*:TransportExecutionPlan/cac:TransportExecutionPlanRequestDocumentReference/cbc:ID/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:TransportExecutionPlanRequestDocumentReference/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Request issue date</Name>
-          <Expr>/*:TransportExecutionPlan/cac:TransportExecutionPlanRequestDocumentReference/cbc:IssueDate/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:TransportExecutionPlanRequestDocumentReference/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Request issue time</Name>
-          <Expr>/*:TransportExecutionPlan/cac:TransportExecutionPlanRequestDocumentReference/cbc:IssueTime/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:TransportExecutionPlanRequestDocumentReference/cbc:IssueTime/text()</Expr>
         </Field>
       </Form>
       <Form title="Consignment">
         <Field>
           <Name>Consignment ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:TransportExecutionPlan/cac:Consignment/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:TransportExecutionPlan/cac:Consignment/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Consignee assigned ID</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cbc:ConsigneeAssignedID/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cbc:ConsigneeAssignedID/text()</Expr>
         </Field>
         <Field>
           <Name>Consignor assigned ID</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cbc:ConsignorAssignedID/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cbc:ConsignorAssignedID/text()</Expr>
         </Field>
         <Field>
           <Name>Gross weight</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cbc:GrossWeightMeasure/text()</Expr>
-            <Expr as="text">string(/*:TransportExecutionPlan/cac:Consignment/cbc:GrossWeightMeasure/@unitCode)</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cbc:GrossWeightMeasure/text()</Expr>
+            <Expr as="text">string(//*:TransportExecutionPlan/cac:Consignment/cbc:GrossWeightMeasure/@unitCode)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Gross volume</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cbc:GrossVolumeMeasure/text()</Expr>
-            <Expr as="text">string(/*:TransportExecutionPlan/cac:Consignment/cbc:GrossVolumeMeasure/@unitCode)</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cbc:GrossVolumeMeasure/text()</Expr>
+            <Expr as="text">string(//*:TransportExecutionPlan/cac:Consignment/cbc:GrossVolumeMeasure/@unitCode)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Loading length</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cbc:LoadingLengthMeasure/text()</Expr>
-            <Expr as="text">string(/*:TransportExecutionPlan/cac:Consignment/cbc:LoadingLengthMeasure/@unitCode)</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cbc:LoadingLengthMeasure/text()</Expr>
+            <Expr as="text">string(//*:TransportExecutionPlan/cac:Consignment/cbc:LoadingLengthMeasure/@unitCode)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Hazardous risk</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cbc:HazardousRiskIndicator/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cbc:HazardousRiskIndicator/text()</Expr>
         </Field>
         <Field>
           <Name>Handling unit quantity</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cbc:TotalTransportHandlingUnitQuantity/text()</Expr>
-            <Expr as="text">string(/*:TransportExecutionPlan/cac:Consignment/cbc:TotalTransportHandlingUnitQuantity/@unitCode)</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cbc:TotalTransportHandlingUnitQuantity/text()</Expr>
+            <Expr as="text">string(//*:TransportExecutionPlan/cac:Consignment/cbc:TotalTransportHandlingUnitQuantity/@unitCode)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Departure country</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:OriginalDepartureCountry/cbc:IdentificationCode/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:OriginalDepartureCountry/cbc:IdentificationCode/text()</Expr>
         </Field>
         <Field>
           <Name>Destination country</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:FinalDestinationCountry/cbc:IdentificationCode/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:FinalDestinationCountry/cbc:IdentificationCode/text()</Expr>
         </Field>
         <Field>
           <Name>Payment terms</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PaymentTerms/cbc:ID/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PaymentTerms/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Payment terms note</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PaymentTerms/cbc:Note/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PaymentTerms/cbc:Note/text()</Expr>
         </Field>
         <Field>
           <Name>Freight charge</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:FreightAllowanceCharge/cbc:Amount/text()</Expr>
-            <Expr as="text">string(/*:TransportExecutionPlan/cac:Consignment/cac:FreightAllowanceCharge/cbc:Amount/@currencyID)</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:FreightAllowanceCharge/cbc:Amount/text()</Expr>
+            <Expr as="text">string(//*:TransportExecutionPlan/cac:Consignment/cac:FreightAllowanceCharge/cbc:Amount/@currencyID)</Expr>
           </DisplayBlock>
         </Field>
       </Form>
       <Form title="Customs declaration">
         <Field>
           <Name>Declaration ID</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cbc:ID/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Function code</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cbc:FunctionCode/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cbc:FunctionCode/text()</Expr>
         </Field>
         <Field>
           <Name>Valid from</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cac:ValidityPeriod/cbc:StartDate/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cac:ValidityPeriod/cbc:StartDate/text()</Expr>
         </Field>
         <Field>
           <Name>Customs document reference</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cac:AdditionalDocumentReference/cbc:ID/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cac:AdditionalDocumentReference/cbc:ID/text()</Expr>
         </Field>
       </Form>
       <Form title="Office of entry">
         <Field>
           <Name>Location name</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cbc:Name/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cbc:Name/text()</Expr>
         </Field>
         <Field>
           <Name>Location ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Street address</Name>
-          <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cac:Address/cbc:StreetName/text()</Expr>
+          <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cac:Address/cbc:StreetName/text()</Expr>
         </Field>
         <Field>
           <Name>City and country</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cac:Address/cbc:CityName/text()</Expr>
-            <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cac:Address/cac:Country/cbc:IdentificationCode/text()</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cac:Address/cbc:CityName/text()</Expr>
+            <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:OfficeOfEntryLocation/cac:Address/cac:Country/cbc:IdentificationCode/text()</Expr>
           </DisplayBlock>
         </Field>
       </Form>
     </Fields>
     <Note>
-      <Expr>/*:TransportExecutionPlan/cbc:Note/text()</Expr>
+      <Expr>//*:TransportExecutionPlan/cbc:Note/text()</Expr>
     </Note>
     <Party>
       <Stakeholders>
-        <Primary block="/*:TransportExecutionPlan/cac:SenderParty" title="Sender">
+        <Primary block="//*:TransportExecutionPlan/cac:SenderParty" title="Sender">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:SenderParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -223,7 +223,7 @@
             <Expr>cac:SenderParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Primary block="/*:TransportExecutionPlan/cac:ReceiverParty" title="Receiver">
+        <Primary block="//*:TransportExecutionPlan/cac:ReceiverParty" title="Receiver">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ReceiverParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:ReceiverParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -251,7 +251,7 @@
             <Expr>cac:ReceiverParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Primary block="/*:TransportExecutionPlan/cac:TransportUserParty" title="Transport user">
+        <Primary block="//*:TransportExecutionPlan/cac:TransportUserParty" title="Transport user">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:TransportUserParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:TransportUserParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -280,7 +280,7 @@
             <Expr>cac:TransportUserParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Secondary block="/*:TransportExecutionPlan/cac:TransportServiceProviderParty" title="Transport service provider">
+        <Secondary block="//*:TransportExecutionPlan/cac:TransportServiceProviderParty" title="Transport service provider">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:TransportServiceProviderParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -300,7 +300,7 @@
             <Expr>cac:TransportServiceProviderParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:TransportExecutionPlan/cac:BillToParty" title="Bill to">
+        <Secondary block="//*:TransportExecutionPlan/cac:BillToParty" title="Bill to">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:BillToParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:BillToParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -315,7 +315,7 @@
             <Expr>cac:BillToParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:TransportExecutionPlan/cac:Consignment/cac:ConsigneeParty" title="Consignee">
+        <Secondary block="//*:TransportExecutionPlan/cac:Consignment/cac:ConsigneeParty" title="Consignee">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ConsigneeParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -333,7 +333,7 @@
             <Expr>cac:ConsigneeParty/cac:Contact/cbc:Name/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:TransportExecutionPlan/cac:Consignment/cac:ConsignorParty" title="Consignor">
+        <Secondary block="//*:TransportExecutionPlan/cac:Consignment/cac:ConsignorParty" title="Consignor">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ConsignorParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -351,7 +351,7 @@
             <Expr>cac:ConsignorParty/cac:Contact/cbc:Name/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:TransportExecutionPlan/cac:Consignment/cac:CarrierParty" title="Consignment carrier">
+        <Secondary block="//*:TransportExecutionPlan/cac:Consignment/cac:CarrierParty" title="Consignment carrier">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:CarrierParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -364,7 +364,7 @@
             <Expr>cac:CarrierParty/cac:Person/cac:IdentityDocumentReference/cbc:ID/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cac:CustomsParty" title="Customs party">
+        <Secondary block="//*:TransportExecutionPlan/cac:Consignment/cac:CustomsDeclaration/cac:CustomsParty" title="Customs party">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:CustomsParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -384,55 +384,55 @@
           <Field>
             <Name>Requested pickup</Name>
             <DisplayBlock>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cbc:IdentificationID/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Location/cbc:Name/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Period/cbc:StartDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Period/cbc:StartTime/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Period/cbc:EndDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Period/cbc:EndTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cbc:IdentificationID/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Location/cbc:Name/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Period/cbc:StartDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Period/cbc:StartTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Period/cbc:EndDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedPickupTransportEvent/cac:Period/cbc:EndTime/text()</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Requested delivery</Name>
             <DisplayBlock>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cbc:IdentificationID/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Location/cbc:Name/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Period/cbc:StartDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Period/cbc:StartTime/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Period/cbc:EndDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Period/cbc:EndTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cbc:IdentificationID/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Location/cbc:Name/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Period/cbc:StartDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Period/cbc:StartTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Period/cbc:EndDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:RequestedDeliveryTransportEvent/cac:Period/cbc:EndTime/text()</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Planned pickup</Name>
             <DisplayBlock>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cbc:IdentificationID/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Location/cbc:Name/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Period/cbc:StartDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Period/cbc:StartTime/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Period/cbc:EndDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Period/cbc:EndTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cbc:IdentificationID/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Location/cbc:Name/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Period/cbc:StartDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Period/cbc:StartTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Period/cbc:EndDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedPickupTransportEvent/cac:Period/cbc:EndTime/text()</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Planned delivery</Name>
             <DisplayBlock>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cbc:IdentificationID/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Location/cbc:Name/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Period/cbc:StartDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Period/cbc:StartTime/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Period/cbc:EndDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Period/cbc:EndTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cbc:IdentificationID/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Location/cbc:Name/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Period/cbc:StartDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Period/cbc:StartTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Period/cbc:EndDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:PlannedDeliveryTransportEvent/cac:Period/cbc:EndTime/text()</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Consignment transport event</Name>
             <DisplayBlock>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Location/cbc:Name/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Period/cbc:StartDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Period/cbc:StartTime/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Period/cbc:EndDate/text()</Expr>
-              <Expr>/*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Period/cbc:EndTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Location/cbc:Name/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Period/cbc:StartDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Period/cbc:StartTime/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Period/cbc:EndDate/text()</Expr>
+              <Expr>//*:TransportExecutionPlan/cac:Consignment/cac:TransportEvent/cac:Period/cbc:EndTime/text()</Expr>
             </DisplayBlock>
           </Field>
         </Form>
@@ -440,7 +440,7 @@
     </Section>
     <Section>
       <Fields>
-        <Table foreach="/*:TransportExecutionPlan/cac:Consignment/cac:MainCarriageShipmentStage | /*:TransportExecutionPlan/cac:Consignment/cac:PreCarriageShipmentStage | /*:TransportExecutionPlan/cac:Consignment/cac:OnCarriageShipmentStage" title="Carriage stages" hasRowDetail="true">
+        <Table foreach="//*:TransportExecutionPlan/cac:Consignment/cac:MainCarriageShipmentStage | //*:TransportExecutionPlan/cac:Consignment/cac:PreCarriageShipmentStage | //*:TransportExecutionPlan/cac:Consignment/cac:OnCarriageShipmentStage" title="Carriage stages" hasRowDetail="true">
           <Field>
             <Name>Stage</Name>
             <Expr>local-name()</Expr>
@@ -491,7 +491,7 @@
     </Section>
     <Section>
       <Fields>
-        <Table foreach="/*:TransportExecutionPlan/cac:Consignment/cac:TransportHandlingUnit" title="Transport handling units" hasRowDetail="true">
+        <Table foreach="//*:TransportExecutionPlan/cac:Consignment/cac:TransportHandlingUnit" title="Transport handling units" hasRowDetail="true">
           <Field>
             <Name>Handling unit ID</Name>
             <DisplayBlock format="singleLine">
@@ -689,7 +689,7 @@
     </Section>
     <Section>
       <Fields>
-        <Table foreach="/*:TransportExecutionPlan/cac:AdditionalDocumentReference" title="Additional documents">
+        <Table foreach="//*:TransportExecutionPlan/cac:AdditionalDocumentReference" title="Additional documents">
           <Field>
             <Name>Document ID</Name>
             <Expr>cbc:ID/text()</Expr>

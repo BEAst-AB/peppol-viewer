@@ -7,134 +7,134 @@
   </Namespaces>
   <WindowTitle>Transportation Status</WindowTitle>
   <PageTitle>Transportation Status</PageTitle>
-  <DocumentTitle>/*:TransportationStatus/cbc:ID/text()</DocumentTitle>
+  <DocumentTitle>//*:TransportationStatus/cbc:ID/text()</DocumentTitle>
   <TranslationXmlFile>dictionary.xml</TranslationXmlFile>
   <Section>
     <Fields>
       <Form title="Transportation status">
         <Field>
           <Name>Profile</Name>
-          <Expr>/*:TransportationStatus/cbc:ProfileID/text()</Expr>
+          <Expr>//*:TransportationStatus/cbc:ProfileID/text()</Expr>
         </Field>
         <Field>
           <Name>Profile execution ID</Name>
-          <Expr>/*:TransportationStatus/cbc:ProfileExecutionID/text()</Expr>
+          <Expr>//*:TransportationStatus/cbc:ProfileExecutionID/text()</Expr>
         </Field>
         <Field>
           <Name>Description</Name>
-          <Expr>/*:TransportationStatus/cbc:Description/text()</Expr>
+          <Expr>//*:TransportationStatus/cbc:Description/text()</Expr>
         </Field>
         <Field>
           <Name>Shipping order ID</Name>
-          <Expr>/*:TransportationStatus/cbc:ShippingOrderID/text()</Expr>
+          <Expr>//*:TransportationStatus/cbc:ShippingOrderID/text()</Expr>
         </Field>
         <Field>
           <Name>Status type</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportationStatus/cbc:TransportationStatusTypeCode/text()</Expr>
-            <Expr as="text">string(/*:TransportationStatus/cbc:TransportationStatusTypeCode/@listID)</Expr>
+            <Expr>//*:TransportationStatus/cbc:TransportationStatusTypeCode/text()</Expr>
+            <Expr as="text">string(//*:TransportationStatus/cbc:TransportationStatusTypeCode/@listID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Transport execution status</Name>
-          <Expr>/*:TransportationStatus/cbc:TransportExecutionStatusCode/text()</Expr>
+          <Expr>//*:TransportationStatus/cbc:TransportExecutionStatusCode/text()</Expr>
         </Field>
       </Form>
       <Key>
         <Field>
           <Name>Issue date</Name>
-          <Expr>/*:TransportationStatus/cbc:IssueDate/text()</Expr>
+          <Expr>//*:TransportationStatus/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Issue time</Name>
-          <Expr>/*:TransportationStatus/cbc:IssueTime/text()</Expr>
+          <Expr>//*:TransportationStatus/cbc:IssueTime/text()</Expr>
         </Field>
       </Key>
       <Form title="Consignment">
         <Field>
           <Name>Consignment ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportationStatus/cac:Consignment/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:TransportationStatus/cac:Consignment/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:TransportationStatus/cac:Consignment/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:TransportationStatus/cac:Consignment/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Consignment condition</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportationStatus/cac:Consignment/cac:Status/cbc:ConditionCode/text()</Expr>
-            <Expr as="text">string(/*:TransportationStatus/cac:Consignment/cac:Status/cbc:ConditionCode/@listID)</Expr>
+            <Expr>//*:TransportationStatus/cac:Consignment/cac:Status/cbc:ConditionCode/text()</Expr>
+            <Expr as="text">string(//*:TransportationStatus/cac:Consignment/cac:Status/cbc:ConditionCode/@listID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Consignment status description</Name>
-          <Expr>/*:TransportationStatus/cac:Consignment/cac:Status/cbc:Description/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:Consignment/cac:Status/cbc:Description/text()</Expr>
         </Field>
       </Form>
       <Form title="Transportation status request reference">
         <Field>
           <Name>Request ID</Name>
-          <Expr>/*:TransportationStatus/cac:TransportationStatusRequestDocumentReference/cbc:ID/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:TransportationStatusRequestDocumentReference/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Request issue date</Name>
-          <Expr>/*:TransportationStatus/cac:TransportationStatusRequestDocumentReference/cbc:IssueDate/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:TransportationStatusRequestDocumentReference/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Request issue time</Name>
-          <Expr>/*:TransportationStatus/cac:TransportationStatusRequestDocumentReference/cbc:IssueTime/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:TransportationStatusRequestDocumentReference/cbc:IssueTime/text()</Expr>
         </Field>
       </Form>
       <Form title="Transport execution plan reference">
         <Field>
           <Name>Plan ID</Name>
-          <Expr>/*:TransportationStatus/cac:TransportExecutionPlanDocumentReference/cbc:ID/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:TransportExecutionPlanDocumentReference/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Plan issue date</Name>
-          <Expr>/*:TransportationStatus/cac:TransportExecutionPlanDocumentReference/cbc:IssueDate/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:TransportExecutionPlanDocumentReference/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Plan issue time</Name>
-          <Expr>/*:TransportationStatus/cac:TransportExecutionPlanDocumentReference/cbc:IssueTime/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:TransportExecutionPlanDocumentReference/cbc:IssueTime/text()</Expr>
         </Field>
       </Form>
       <Form title="Signature">
         <Field>
           <Name>Signature ID</Name>
-          <Expr>/*:TransportationStatus/cac:Signature/cbc:ID/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:Signature/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Validation date</Name>
-          <Expr>/*:TransportationStatus/cac:Signature/cbc:ValidationDate/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:Signature/cbc:ValidationDate/text()</Expr>
         </Field>
         <Field>
           <Name>Validation time</Name>
-          <Expr>/*:TransportationStatus/cac:Signature/cbc:ValidationTime/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:Signature/cbc:ValidationTime/text()</Expr>
         </Field>
         <Field>
           <Name>Signatory</Name>
-          <Expr>/*:TransportationStatus/cac:Signature/cac:SignatoryParty/cac:PartyName/cbc:Name/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:Signature/cac:SignatoryParty/cac:PartyName/cbc:Name/text()</Expr>
         </Field>
         <Field>
           <Name>Signatory person</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:TransportationStatus/cac:Signature/cac:SignatoryParty/cac:Person/cbc:FirstName/text()</Expr>
-            <Expr>/*:TransportationStatus/cac:Signature/cac:SignatoryParty/cac:Person/cbc:FamilyName/text()</Expr>
+            <Expr>//*:TransportationStatus/cac:Signature/cac:SignatoryParty/cac:Person/cbc:FirstName/text()</Expr>
+            <Expr>//*:TransportationStatus/cac:Signature/cac:SignatoryParty/cac:Person/cbc:FamilyName/text()</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Signatory role</Name>
-          <Expr>/*:TransportationStatus/cac:Signature/cac:SignatoryParty/cac:Person/cbc:JobTitle/text()</Expr>
+          <Expr>//*:TransportationStatus/cac:Signature/cac:SignatoryParty/cac:Person/cbc:JobTitle/text()</Expr>
         </Field>
         <Field>
           <Name>Signature document</Name>
-          <Expr>string(/*:TransportationStatus/cac:Signature/cac:DigitalSignatureAttachment/cbc:EmbeddedDocumentBinaryObject/@filename)</Expr>
+          <Expr>string(//*:TransportationStatus/cac:Signature/cac:DigitalSignatureAttachment/cbc:EmbeddedDocumentBinaryObject/@filename)</Expr>
         </Field>
       </Form>
     </Fields>
     <Party>
       <Stakeholders>
-        <Primary block="/*:TransportationStatus/cac:SenderParty" title="Sender">
+        <Primary block="//*:TransportationStatus/cac:SenderParty" title="Sender">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:SenderParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:SenderParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -163,7 +163,7 @@
             <Expr>cac:SenderParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Primary block="/*:TransportationStatus/cac:ReceiverParty" title="Receiver">
+        <Primary block="//*:TransportationStatus/cac:ReceiverParty" title="Receiver">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ReceiverParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:ReceiverParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -196,7 +196,7 @@
     </Party>
     <Section>
       <Fields>
-        <Table foreach="/*:TransportationStatus/cac:Consignment/cac:TransportEvent" title="Consignment transport events" hasRowDetail="true">
+        <Table foreach="//*:TransportationStatus/cac:Consignment/cac:TransportEvent" title="Consignment transport events" hasRowDetail="true">
           <Field>
             <Name>Event ID</Name>
             <Expr>cbc:IdentificationID/text()</Expr>
@@ -244,7 +244,7 @@
             </DisplayBlock>
           </Field>
         </Table>
-        <Table foreach="/*:TransportationStatus/cac:TransportEvent" title="Transportation events" hasRowDetail="true">
+        <Table foreach="//*:TransportationStatus/cac:TransportEvent" title="Transportation events" hasRowDetail="true">
           <Field>
             <Name>Event ID</Name>
             <Expr>cbc:IdentificationID/text()</Expr>
@@ -292,7 +292,7 @@
             </DisplayBlock>
           </Field>
         </Table>
-        <Table foreach="/*:TransportationStatus/cac:Consignment/cac:TransportHandlingUnit" title="Transport handling units" hasRowDetail="true">
+        <Table foreach="//*:TransportationStatus/cac:Consignment/cac:TransportHandlingUnit" title="Transport handling units" hasRowDetail="true">
           <Field>
             <Name>Handling unit ID</Name>
             <DisplayBlock format="singleLine">
@@ -312,7 +312,7 @@
     </Section>
     <Section>
       <Fields>
-        <Table foreach="/*:TransportationStatus/cac:DocumentReference" title="Document references">
+        <Table foreach="//*:TransportationStatus/cac:DocumentReference" title="Document references">
           <Field>
             <Name>Document ID</Name>
             <Expr>cbc:ID/text()</Expr>

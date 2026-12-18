@@ -7,62 +7,62 @@
   </Namespaces>
   <WindowTitle>Order Agreement</WindowTitle>
   <PageTitle>Order Agreement</PageTitle>
-  <DocumentTitle>/*:OrderResponse/cbc:ID/text()</DocumentTitle>
+  <DocumentTitle>//*:OrderResponse/cbc:ID/text()</DocumentTitle>
   <TranslationXmlFile>dictionary.xml</TranslationXmlFile>
   <Section>
     <Fields>
       <Form title="Order agreement">
         <Field>
           <Name>Sales order</Name>
-          <Expr>/*:OrderResponse/cbc:SalesOrderID/text()</Expr>
+          <Expr>//*:OrderResponse/cbc:SalesOrderID/text()</Expr>
         </Field>
         <Field>
           <Name>Customer reference</Name>
-          <Expr>/*:OrderResponse/cbc:CustomerReference/text()</Expr>
+          <Expr>//*:OrderResponse/cbc:CustomerReference/text()</Expr>
         </Field>
         <Field>
           <Name>Previous order agreement</Name>
-          <Expr>/*:OrderResponse/cac:OrderReference/cbc:ID/text()</Expr>
+          <Expr>//*:OrderResponse/cac:OrderReference/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Tender or lot reference</Name>
-          <Expr>/*:OrderResponse/cac:OriginatorDocumentReference/cbc:ID/text()</Expr>
+          <Expr>//*:OrderResponse/cac:OriginatorDocumentReference/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Contract</Name>
-          <Expr>/*:OrderResponse/cac:Contract/cbc:ID/text()</Expr>
+          <Expr>//*:OrderResponse/cac:Contract/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Currency</Name>
-          <Expr>/*:OrderResponse/cbc:DocumentCurrencyCode/text()</Expr>
+          <Expr>//*:OrderResponse/cbc:DocumentCurrencyCode/text()</Expr>
         </Field>
       </Form>
       <Key>
         <Field>
           <Name>Issue date</Name>
-          <Expr>/*:OrderResponse/cbc:IssueDate/text()</Expr>
+          <Expr>//*:OrderResponse/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Issue time</Name>
-          <Expr>/*:OrderResponse/cbc:IssueTime/text()</Expr>
+          <Expr>//*:OrderResponse/cbc:IssueTime/text()</Expr>
         </Field>
         <Field>
           <Name>Promised delivery period</Name>
           <DisplayBlock>
-            <Expr>/*:OrderResponse/cac:Delivery/cac:PromisedDeliveryPeriod/cbc:StartDate/text()</Expr>
-            <Expr>/*:OrderResponse/cac:Delivery/cac:PromisedDeliveryPeriod/cbc:StartTime/text()</Expr>
-            <Expr>/*:OrderResponse/cac:Delivery/cac:PromisedDeliveryPeriod/cbc:EndDate/text()</Expr>
-            <Expr>/*:OrderResponse/cac:Delivery/cac:PromisedDeliveryPeriod/cbc:EndTime/text()</Expr>
+            <Expr>//*:OrderResponse/cac:Delivery/cac:PromisedDeliveryPeriod/cbc:StartDate/text()</Expr>
+            <Expr>//*:OrderResponse/cac:Delivery/cac:PromisedDeliveryPeriod/cbc:StartTime/text()</Expr>
+            <Expr>//*:OrderResponse/cac:Delivery/cac:PromisedDeliveryPeriod/cbc:EndDate/text()</Expr>
+            <Expr>//*:OrderResponse/cac:Delivery/cac:PromisedDeliveryPeriod/cbc:EndTime/text()</Expr>
           </DisplayBlock>
         </Field>
       </Key>
     </Fields>
     <Note>
-      <Expr>/*:OrderResponse/cbc:Note/text()</Expr>
+      <Expr>//*:OrderResponse/cbc:Note/text()</Expr>
     </Note>
     <Reference>
       <Data>
-        <Field forEach="/*:OrderResponse/cac:AdditionalDocumentReference">
+        <Field forEach="//*:OrderResponse/cac:AdditionalDocumentReference">
           <Name>cbc:DocumentType/text()</Name>
           <Expr>cbc:ID/text()</Expr>
         </Field>
@@ -70,7 +70,7 @@
     </Reference>
     <Party>
       <Stakeholders>
-        <Primary block="/*:OrderResponse/cac:SellerSupplierParty/cac:Party" title="Seller / Supplier">
+        <Primary block="//*:OrderResponse/cac:SellerSupplierParty/cac:Party" title="Seller / Supplier">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:Party/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
             <Expr>cac:Party/cbc:EndpointID/text()</Expr>
@@ -90,7 +90,7 @@
             <Expr>cac:Party/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Primary block="/*:OrderResponse/cac:BuyerCustomerParty" title="Buyer / Customer">
+        <Primary block="//*:OrderResponse/cac:BuyerCustomerParty" title="Buyer / Customer">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:BuyerCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
             <Expr>cac:BuyerCustomerParty/cac:Party/cbc:EndpointID/text()</Expr>
@@ -110,19 +110,19 @@
             <Expr>cac:BuyerCustomerParty/cac:DeliveryContact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Secondary block="/*:OrderResponse/cac:OriginatorCustomerParty/cac:Party" title="Originator">
+        <Secondary block="//*:OrderResponse/cac:OriginatorCustomerParty/cac:Party" title="Originator">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:Party/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:Party/cac:PartyIdentification/cbc:ID/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:OrderResponse/cac:AccountingCustomerParty/cac:Party" title="Accounting customer">
+        <Secondary block="//*:OrderResponse/cac:AccountingCustomerParty/cac:Party" title="Accounting customer">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:Party/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:Party/cac:PartyIdentification/cbc:ID/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:OrderResponse/cac:Delivery/cac:DeliveryParty" title="Delivery party">
+        <Secondary block="//*:OrderResponse/cac:Delivery/cac:DeliveryParty" title="Delivery party">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:DeliveryParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:DeliveryParty/cac:PartyIdentification/cbc:ID/text()</Expr>
@@ -135,7 +135,7 @@
             </DisplayBlock>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:OrderResponse/cac:DeliveryTerms/cac:DeliveryLocation" title="Delivery location">
+        <Secondary block="//*:OrderResponse/cac:DeliveryTerms/cac:DeliveryLocation" title="Delivery location">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:DeliveryLocation/cbc:ID/text()</Expr>
             <Expr>cac:DeliveryLocation/cac:Address/cbc:StreetName/text()</Expr>
@@ -155,61 +155,61 @@
           <Field>
             <Name>Line extension amount</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:OrderResponse/cac:LegalMonetaryTotal/cbc:LineExtensionAmount/text()</Expr>
-              <Expr as="text">/*:OrderResponse/cac:LegalMonetaryTotal/cbc:LineExtensionAmount/@currencyID</Expr>
+              <Expr>//*:OrderResponse/cac:LegalMonetaryTotal/cbc:LineExtensionAmount/text()</Expr>
+              <Expr as="text">//*:OrderResponse/cac:LegalMonetaryTotal/cbc:LineExtensionAmount/@currencyID</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Tax exclusive amount</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:OrderResponse/cac:LegalMonetaryTotal/cbc:TaxExclusiveAmount/text()</Expr>
-              <Expr as="text">/*:OrderResponse/cac:LegalMonetaryTotal/cbc:TaxExclusiveAmount/@currencyID</Expr>
+              <Expr>//*:OrderResponse/cac:LegalMonetaryTotal/cbc:TaxExclusiveAmount/text()</Expr>
+              <Expr as="text">//*:OrderResponse/cac:LegalMonetaryTotal/cbc:TaxExclusiveAmount/@currencyID</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Tax inclusive amount</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:OrderResponse/cac:LegalMonetaryTotal/cbc:TaxInclusiveAmount/text()</Expr>
-              <Expr as="text">/*:OrderResponse/cac:LegalMonetaryTotal/cbc:TaxInclusiveAmount/@currencyID</Expr>
+              <Expr>//*:OrderResponse/cac:LegalMonetaryTotal/cbc:TaxInclusiveAmount/text()</Expr>
+              <Expr as="text">//*:OrderResponse/cac:LegalMonetaryTotal/cbc:TaxInclusiveAmount/@currencyID</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Allowance total</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:OrderResponse/cac:LegalMonetaryTotal/cbc:AllowanceTotalAmount/text()</Expr>
-              <Expr as="text">/*:OrderResponse/cac:LegalMonetaryTotal/cbc:AllowanceTotalAmount/@currencyID</Expr>
+              <Expr>//*:OrderResponse/cac:LegalMonetaryTotal/cbc:AllowanceTotalAmount/text()</Expr>
+              <Expr as="text">//*:OrderResponse/cac:LegalMonetaryTotal/cbc:AllowanceTotalAmount/@currencyID</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Charge total</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:OrderResponse/cac:LegalMonetaryTotal/cbc:ChargeTotalAmount/text()</Expr>
-              <Expr as="text">/*:OrderResponse/cac:LegalMonetaryTotal/cbc:ChargeTotalAmount/@currencyID</Expr>
+              <Expr>//*:OrderResponse/cac:LegalMonetaryTotal/cbc:ChargeTotalAmount/text()</Expr>
+              <Expr as="text">//*:OrderResponse/cac:LegalMonetaryTotal/cbc:ChargeTotalAmount/@currencyID</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Prepaid amount</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:OrderResponse/cac:LegalMonetaryTotal/cbc:PrepaidAmount/text()</Expr>
-              <Expr as="text">/*:OrderResponse/cac:LegalMonetaryTotal/cbc:PrepaidAmount/@currencyID</Expr>
+              <Expr>//*:OrderResponse/cac:LegalMonetaryTotal/cbc:PrepaidAmount/text()</Expr>
+              <Expr as="text">//*:OrderResponse/cac:LegalMonetaryTotal/cbc:PrepaidAmount/@currencyID</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Payable amount</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:OrderResponse/cac:LegalMonetaryTotal/cbc:PayableAmount/text()</Expr>
-              <Expr as="text">/*:OrderResponse/cac:LegalMonetaryTotal/cbc:PayableAmount/@currencyID</Expr>
+              <Expr>//*:OrderResponse/cac:LegalMonetaryTotal/cbc:PayableAmount/text()</Expr>
+              <Expr as="text">//*:OrderResponse/cac:LegalMonetaryTotal/cbc:PayableAmount/@currencyID</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Tax amount</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:OrderResponse/cac:TaxTotal/cbc:TaxAmount/text()</Expr>
-              <Expr as="text">/*:OrderResponse/cac:TaxTotal/cbc:TaxAmount/@currencyID</Expr>
+              <Expr>//*:OrderResponse/cac:TaxTotal/cbc:TaxAmount/text()</Expr>
+              <Expr as="text">//*:OrderResponse/cac:TaxTotal/cbc:TaxAmount/@currencyID</Expr>
             </DisplayBlock>
           </Field>
         </Form>
-        <Table foreach="/*:OrderResponse/cac:AllowanceCharge" title="Allowances and charges">
+        <Table foreach="//*:OrderResponse/cac:AllowanceCharge" title="Allowances and charges">
           <Field>
             <Name>Charge</Name>
             <Expr>cbc:ChargeIndicator/text()</Expr>
@@ -226,7 +226,7 @@
             </DisplayBlock>
           </Field>
         </Table>
-        <Table foreach="/*:OrderResponse/cac:TaxTotal/cac:TaxSubtotal" title="Tax breakdown">
+        <Table foreach="//*:OrderResponse/cac:TaxTotal/cac:TaxSubtotal" title="Tax breakdown">
           <Field>
             <Name>Taxable amount</Name>
             <DisplayBlock format="singleLine">
@@ -258,7 +258,7 @@
             <Expr>cac:TaxCategory/cac:TaxScheme/cbc:ID/text()</Expr>
           </Field>
         </Table>
-        <Table foreach="/*:OrderResponse/cac:OrderLine/cac:LineItem" title="Order lines" hasRowDetail="true">
+        <Table foreach="//*:OrderResponse/cac:OrderLine/cac:LineItem" title="Order lines" hasRowDetail="true">
           <Field>
             <Name>Line ID</Name>
             <Expr>cbc:ID/text()</Expr>

@@ -7,100 +7,100 @@
   </Namespaces>
   <WindowTitle>Receipt Advice</WindowTitle>
   <PageTitle>Receipt Advice</PageTitle>
-  <DocumentTitle>/*:ReceiptAdvice/cbc:ID/text()</DocumentTitle>
+  <DocumentTitle>//*:ReceiptAdvice/cbc:ID/text()</DocumentTitle>
   <TranslationXmlFile>dictionary.xml</TranslationXmlFile>
   <Section>
     <Fields>
       <Form title="Receipt advice">
         <Field>
           <Name>Receipt type</Name>
-          <Expr>/*:ReceiptAdvice/cbc:ReceiptAdviceTypeCode/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cbc:ReceiptAdviceTypeCode/text()</Expr>
         </Field>
         <Field>
           <Name>Status</Name>
-          <Expr>/*:ReceiptAdvice/cbc:DocumentStatusCode/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cbc:DocumentStatusCode/text()</Expr>
         </Field>
         <Field>
           <Name>Order reference</Name>
-          <Expr>/*:ReceiptAdvice/cac:OrderReference/cbc:ID/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:OrderReference/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Despatch reference</Name>
-          <Expr>/*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:ID/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Despatch status</Name>
-          <Expr>/*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:DocumentStatusCode/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:DocumentStatusCode/text()</Expr>
         </Field>
         <Field>
           <Name>Despatch status description</Name>
-          <Expr>/*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:DocumentDescription/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:DocumentDescription/text()</Expr>
         </Field>
       </Form>
       <Key>
         <Field>
           <Name>Issue date</Name>
-          <Expr>/*:ReceiptAdvice/cbc:IssueDate/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Issue time</Name>
-          <Expr>/*:ReceiptAdvice/cbc:IssueTime/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cbc:IssueTime/text()</Expr>
         </Field>
         <Field>
           <Name>Despatch issue date</Name>
-          <Expr>/*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:IssueDate/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Despatch issue time</Name>
-          <Expr>/*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:IssueTime/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:DespatchDocumentReference/cbc:IssueTime/text()</Expr>
         </Field>
       </Key>
       <Form title="Shipment">
         <Field>
           <Name>Shipment ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:ReceiptAdvice/cac:Shipment/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:ReceiptAdvice/cac:Shipment/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:ReceiptAdvice/cac:Shipment/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:ReceiptAdvice/cac:Shipment/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Shipment information</Name>
-          <Expr>/*:ReceiptAdvice/cac:Shipment/cbc:Information/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:Shipment/cbc:Information/text()</Expr>
         </Field>
         <Field>
           <Name>Consignment ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:ReceiptAdvice/cac:Shipment/cac:Consignment/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:ReceiptAdvice/cac:Shipment/cac:Consignment/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:ReceiptAdvice/cac:Shipment/cac:Consignment/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:ReceiptAdvice/cac:Shipment/cac:Consignment/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Actual delivery</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:ReceiptAdvice/cac:Shipment/cac:Delivery/cbc:ActualDeliveryDate/text()</Expr>
-            <Expr>/*:ReceiptAdvice/cac:Shipment/cac:Delivery/cbc:ActualDeliveryTime/text()</Expr>
+            <Expr>//*:ReceiptAdvice/cac:Shipment/cac:Delivery/cbc:ActualDeliveryDate/text()</Expr>
+            <Expr>//*:ReceiptAdvice/cac:Shipment/cac:Delivery/cbc:ActualDeliveryTime/text()</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Delivery terms</Name>
-          <Expr>/*:ReceiptAdvice/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cbc:ID/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Special delivery terms</Name>
-          <Expr>/*:ReceiptAdvice/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cbc:SpecialTerms/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cbc:SpecialTerms/text()</Expr>
         </Field>
         <Field>
           <Name>Delivery terms location</Name>
-          <Expr>/*:ReceiptAdvice/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cac:DeliveryLocation/cbc:ID/text()</Expr>
+          <Expr>//*:ReceiptAdvice/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cac:DeliveryLocation/cbc:ID/text()</Expr>
         </Field>
       </Form>
     </Fields>
     <Note>
-      <Expr>/*:ReceiptAdvice/cbc:Note/text()</Expr>
+      <Expr>//*:ReceiptAdvice/cbc:Note/text()</Expr>
     </Note>
     <Party>
       <Stakeholders>
-        <Primary block="/*:ReceiptAdvice/cac:DeliveryCustomerParty/cac:Party" title="Consignee / Receiver">
+        <Primary block="//*:ReceiptAdvice/cac:DeliveryCustomerParty/cac:Party" title="Consignee / Receiver">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:Party/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:Party/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -130,7 +130,7 @@
             <Expr>cac:Party/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Primary block="/*:ReceiptAdvice/cac:DespatchSupplierParty/cac:Party" title="Despatching party / Consignor">
+        <Primary block="//*:ReceiptAdvice/cac:DespatchSupplierParty/cac:Party" title="Despatching party / Consignor">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:Party/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:Party/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -160,7 +160,7 @@
             <Expr>cac:Party/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Secondary block="/*:ReceiptAdvice/cac:BuyerCustomerParty/cac:Party" title="Buyer">
+        <Secondary block="//*:ReceiptAdvice/cac:BuyerCustomerParty/cac:Party" title="Buyer">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:Party/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -176,7 +176,7 @@
             </DisplayBlock>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:ReceiptAdvice/cac:SellerSupplierParty/cac:Party" title="Seller">
+        <Secondary block="//*:ReceiptAdvice/cac:SellerSupplierParty/cac:Party" title="Seller">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:Party/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -192,7 +192,7 @@
             </DisplayBlock>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:ReceiptAdvice/cac:Shipment/cac:Consignment/cac:CarrierParty" title="Carrier">
+        <Secondary block="//*:ReceiptAdvice/cac:Shipment/cac:Consignment/cac:CarrierParty" title="Carrier">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:CarrierParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -207,7 +207,7 @@
     </Party>
     <Section>
       <Fields>
-        <Table foreach="/*:ReceiptAdvice/cac:AdditionalDocumentReference" title="Additional documents">
+        <Table foreach="//*:ReceiptAdvice/cac:AdditionalDocumentReference" title="Additional documents">
           <Field>
             <Name>Document ID</Name>
             <Expr>cbc:ID/text()</Expr>
@@ -233,7 +233,7 @@
     </Section>
     <Section>
       <Fields>
-        <Table foreach="/*:ReceiptAdvice/cac:Shipment/cac:TransportHandlingUnit" title="Transport handling units" hasRowDetail="true">
+        <Table foreach="//*:ReceiptAdvice/cac:Shipment/cac:TransportHandlingUnit" title="Transport handling units" hasRowDetail="true">
           <Field>
             <Name>Unit ID</Name>
             <DisplayBlock format="singleLine">
@@ -261,7 +261,7 @@
     </Section>
     <Section>
       <Fields>
-        <Table foreach="/*:ReceiptAdvice/cac:ReceiptLine" title="Receipt lines" hasRowDetail="true">
+        <Table foreach="//*:ReceiptAdvice/cac:ReceiptLine" title="Receipt lines" hasRowDetail="true">
           <Field>
             <Name>Line ID</Name>
             <Expr>cbc:ID/text()</Expr>

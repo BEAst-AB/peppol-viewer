@@ -7,187 +7,187 @@
   </Namespaces>
   <WindowTitle>Waybill</WindowTitle>
   <PageTitle>Waybill</PageTitle>
-  <DocumentTitle>/*:Waybill/cbc:ID/text()</DocumentTitle>
+  <DocumentTitle>//*:Waybill/cbc:ID/text()</DocumentTitle>
   <TranslationXmlFile>dictionary.xml</TranslationXmlFile>
   <Section>
     <Fields>
       <Form title="Waybill">
         <Field>
           <Name>Waybill type</Name>
-          <Expr>/*:Waybill/cbc:Name/text()</Expr>
+          <Expr>//*:Waybill/cbc:Name/text()</Expr>
         </Field>
         <Field>
           <Name>Carrier assigned ID</Name>
-          <Expr>/*:Waybill/cbc:CarrierAssignedID/text()</Expr>
+          <Expr>//*:Waybill/cbc:CarrierAssignedID/text()</Expr>
         </Field>
         <Field>
           <Name>Shipping order ID</Name>
-          <Expr>/*:Waybill/cbc:ShippingOrderID/text()</Expr>
+          <Expr>//*:Waybill/cbc:ShippingOrderID/text()</Expr>
         </Field>
         <Field>
           <Name>Profile</Name>
-          <Expr>/*:Waybill/cbc:ProfileID/text()</Expr>
+          <Expr>//*:Waybill/cbc:ProfileID/text()</Expr>
         </Field>
       </Form>
       <Key>
         <Field>
           <Name>Issue date</Name>
-          <Expr>/*:Waybill/cbc:IssueDate/text()</Expr>
+          <Expr>//*:Waybill/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Issue time</Name>
-          <Expr>/*:Waybill/cbc:IssueTime/text()</Expr>
+          <Expr>//*:Waybill/cbc:IssueTime/text()</Expr>
         </Field>
       </Key>
       <Form title="Shipment and consignment">
         <Field>
           <Name>Shipment ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:Waybill/cac:Shipment/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:Waybill/cac:Shipment/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Shipment information</Name>
-          <Expr>/*:Waybill/cac:Shipment/cbc:Information/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cbc:Information/text()</Expr>
         </Field>
         <Field>
           <Name>Consignment ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:Waybill/cac:Shipment/cac:Consignment/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:Waybill/cac:Shipment/cac:Consignment/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Consignee assigned ID</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cbc:ConsigneeAssignedID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cbc:ConsigneeAssignedID/text()</Expr>
         </Field>
         <Field>
           <Name>Consignor assigned ID</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cbc:ConsignorAssignedID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cbc:ConsignorAssignedID/text()</Expr>
         </Field>
         <Field>
           <Name>Gross weight</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cbc:GrossWeightMeasure/text()</Expr>
-            <Expr as="text">string(/*:Waybill/cac:Shipment/cac:Consignment/cbc:GrossWeightMeasure/@unitCode)</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cbc:GrossWeightMeasure/text()</Expr>
+            <Expr as="text">string(//*:Waybill/cac:Shipment/cac:Consignment/cbc:GrossWeightMeasure/@unitCode)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Gross volume</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cbc:GrossVolumeMeasure/text()</Expr>
-            <Expr as="text">string(/*:Waybill/cac:Shipment/cac:Consignment/cbc:GrossVolumeMeasure/@unitCode)</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cbc:GrossVolumeMeasure/text()</Expr>
+            <Expr as="text">string(//*:Waybill/cac:Shipment/cac:Consignment/cbc:GrossVolumeMeasure/@unitCode)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Loading length</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cbc:LoadingLengthMeasure/text()</Expr>
-            <Expr as="text">string(/*:Waybill/cac:Shipment/cac:Consignment/cbc:LoadingLengthMeasure/@unitCode)</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cbc:LoadingLengthMeasure/text()</Expr>
+            <Expr as="text">string(//*:Waybill/cac:Shipment/cac:Consignment/cbc:LoadingLengthMeasure/@unitCode)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Hazardous goods</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cbc:HazardousRiskIndicator/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cbc:HazardousRiskIndicator/text()</Expr>
         </Field>
         <Field>
           <Name>Handling unit quantity</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cbc:TotalTransportHandlingUnitQuantity/text()</Expr>
-            <Expr as="text">string(/*:Waybill/cac:Shipment/cac:Consignment/cbc:TotalTransportHandlingUnitQuantity/@unitCode)</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cbc:TotalTransportHandlingUnitQuantity/text()</Expr>
+            <Expr as="text">string(//*:Waybill/cac:Shipment/cac:Consignment/cbc:TotalTransportHandlingUnitQuantity/@unitCode)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Departure country</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cac:OriginalDepartureCountry/cbc:IdentificationCode/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cac:OriginalDepartureCountry/cbc:IdentificationCode/text()</Expr>
         </Field>
         <Field>
           <Name>Destination country</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cac:FinalDestinationCountry/cbc:IdentificationCode/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cac:FinalDestinationCountry/cbc:IdentificationCode/text()</Expr>
         </Field>
         <Field>
           <Name>Payment terms</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cac:PaymentTerms/cbc:ID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cac:PaymentTerms/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Payment terms note</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Consignment/cac:PaymentTerms/cbc:Note/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Consignment/cac:PaymentTerms/cbc:Note/text()</Expr>
         </Field>
       </Form>
       <Form title="Delivery">
         <Field>
           <Name>Tracking ID</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cbc:TrackingID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cbc:TrackingID/text()</Expr>
         </Field>
         <Field>
           <Name>Delivery location</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryLocation/cbc:Name/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryLocation/cbc:Name/text()</Expr>
         </Field>
         <Field>
           <Name>Delivery location ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryLocation/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryLocation/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryLocation/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryLocation/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Estimated delivery start</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:StartDate/text()</Expr>
-            <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:StartTime/text()</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:StartDate/text()</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:StartTime/text()</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Estimated delivery end</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:EndDate/text()</Expr>
-            <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:EndTime/text()</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:EndDate/text()</Expr>
+            <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:EndTime/text()</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Delivery terms</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cbc:ID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Special delivery terms</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cbc:SpecialTerms/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cbc:SpecialTerms/text()</Expr>
         </Field>
         <Field>
           <Name>Delivery terms location</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cac:DeliveryLocation/cbc:ID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:Delivery/cac:DeliveryTerms/cac:DeliveryLocation/cbc:ID/text()</Expr>
         </Field>
       </Form>
       <Form title="Transport stage">
         <Field>
           <Name>Transport mode</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:ShipmentStage/cbc:TransportModeCode/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:ShipmentStage/cbc:TransportModeCode/text()</Expr>
         </Field>
         <Field>
           <Name>Aircraft ID</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:AirTransport/cbc:AircraftID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:AirTransport/cbc:AircraftID/text()</Expr>
         </Field>
         <Field>
           <Name>Road license plate</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:RoadTransport/cbc:LicensePlateID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:RoadTransport/cbc:LicensePlateID/text()</Expr>
         </Field>
         <Field>
           <Name>Train ID</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:RailTransport/cbc:TrainID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:RailTransport/cbc:TrainID/text()</Expr>
         </Field>
         <Field>
           <Name>Rail car ID</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:RailTransport/cbc:RailCarID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:RailTransport/cbc:RailCarID/text()</Expr>
         </Field>
         <Field>
           <Name>Vessel ID</Name>
-          <Expr>/*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:MaritimeTransport/cbc:VesselID/text()</Expr>
+          <Expr>//*:Waybill/cac:Shipment/cac:ShipmentStage/cac:TransportMeans/cac:MaritimeTransport/cbc:VesselID/text()</Expr>
         </Field>
       </Form>
     </Fields>
     <Party>
       <Stakeholders>
-        <Primary block="/*:Waybill/cac:ConsignorParty" title="Consignor">
+        <Primary block="//*:Waybill/cac:ConsignorParty" title="Consignor">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ConsignorParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:ConsignorParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -216,7 +216,7 @@
             <Expr>cac:ConsignorParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Primary block="/*:Waybill/cac:CarrierParty" title="Carrier">
+        <Primary block="//*:Waybill/cac:CarrierParty" title="Carrier">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:CarrierParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:CarrierParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -247,7 +247,7 @@
             <Expr>cac:CarrierParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Secondary block="/*:Waybill/cac:FreightForwarderParty" title="Freight forwarder">
+        <Secondary block="//*:Waybill/cac:FreightForwarderParty" title="Freight forwarder">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:FreightForwarderParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:FreightForwarderParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -272,7 +272,7 @@
             <Expr>cac:FreightForwarderParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:Waybill/cac:Shipment/cac:Consignment/cac:ConsigneeParty" title="Consignee">
+        <Secondary block="//*:Waybill/cac:Shipment/cac:Consignment/cac:ConsigneeParty" title="Consignee">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ConsigneeParty/cac:PartyName/cbc:Name/text()</Expr>
             <Expr>cac:ConsigneeParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
@@ -301,7 +301,7 @@
     </Party>
     <Section>
       <Fields>
-        <Table foreach="/*:Waybill/cac:Shipment/cac:Consignment/cac:TransportHandlingUnit" title="Transport handling units" hasRowDetail="true">
+        <Table foreach="//*:Waybill/cac:Shipment/cac:Consignment/cac:TransportHandlingUnit" title="Transport handling units" hasRowDetail="true">
           <Field>
             <Name>Handling unit ID</Name>
             <DisplayBlock format="singleLine">
@@ -485,7 +485,7 @@
     </Section>
     <Section>
       <Fields>
-        <Table foreach="/*:Waybill/cac:DocumentReference" title="Documents">
+        <Table foreach="//*:Waybill/cac:DocumentReference" title="Documents">
           <Field>
             <Name>Document ID</Name>
             <Expr>cbc:ID/text()</Expr>
@@ -514,34 +514,34 @@
         <Form title="Signature">
           <Field>
             <Name>Signature ID</Name>
-            <Expr>/*:Waybill/cac:Signature/cbc:ID/text()</Expr>
+            <Expr>//*:Waybill/cac:Signature/cbc:ID/text()</Expr>
           </Field>
           <Field>
             <Name>Validation date</Name>
-            <Expr>/*:Waybill/cac:Signature/cbc:ValidationDate/text()</Expr>
+            <Expr>//*:Waybill/cac:Signature/cbc:ValidationDate/text()</Expr>
           </Field>
           <Field>
             <Name>Validation time</Name>
-            <Expr>/*:Waybill/cac:Signature/cbc:ValidationTime/text()</Expr>
+            <Expr>//*:Waybill/cac:Signature/cbc:ValidationTime/text()</Expr>
           </Field>
           <Field>
             <Name>Signatory</Name>
-            <Expr>/*:Waybill/cac:Signature/cac:SignatoryParty/cac:PartyName/cbc:Name/text()</Expr>
+            <Expr>//*:Waybill/cac:Signature/cac:SignatoryParty/cac:PartyName/cbc:Name/text()</Expr>
           </Field>
           <Field>
             <Name>Signatory person</Name>
             <DisplayBlock format="singleLine">
-              <Expr>/*:Waybill/cac:Signature/cac:SignatoryParty/cac:Person/cbc:FirstName/text()</Expr>
-              <Expr>/*:Waybill/cac:Signature/cac:SignatoryParty/cac:Person/cbc:FamilyName/text()</Expr>
+              <Expr>//*:Waybill/cac:Signature/cac:SignatoryParty/cac:Person/cbc:FirstName/text()</Expr>
+              <Expr>//*:Waybill/cac:Signature/cac:SignatoryParty/cac:Person/cbc:FamilyName/text()</Expr>
             </DisplayBlock>
           </Field>
           <Field>
             <Name>Signatory role</Name>
-            <Expr>/*:Waybill/cac:Signature/cac:SignatoryParty/cac:Person/cbc:JobTitle/text()</Expr>
+            <Expr>//*:Waybill/cac:Signature/cac:SignatoryParty/cac:Person/cbc:JobTitle/text()</Expr>
           </Field>
           <Field>
             <Name>Signature document</Name>
-            <Expr>string(/*:Waybill/cac:Signature/cac:DigitalSignatureAttachment/cbc:EmbeddedDocumentBinaryObject/@filename)</Expr>
+            <Expr>string(//*:Waybill/cac:Signature/cac:DigitalSignatureAttachment/cbc:EmbeddedDocumentBinaryObject/@filename)</Expr>
           </Field>
         </Form>
       </Fields>

@@ -7,37 +7,37 @@
   </Namespaces>
   <WindowTitle>Catalogue Response</WindowTitle>
   <PageTitle>Catalogue Response</PageTitle>
-  <DocumentTitle>/*:ApplicationResponse/cbc:ID/text()</DocumentTitle>
+  <DocumentTitle>//*:ApplicationResponse/cbc:ID/text()</DocumentTitle>
   <TranslationXmlFile>dictionary.xml</TranslationXmlFile>
   <Section>
     <Fields>
       <Form title="Catalogue response">
         <Field>
           <Name>Response ID</Name>
-          <Expr>/*:ApplicationResponse/cbc:ID/text()</Expr>
+          <Expr>//*:ApplicationResponse/cbc:ID/text()</Expr>
         </Field>
         <Field>
           <Name>Profile</Name>
-          <Expr>/*:ApplicationResponse/cbc:ProfileID/text()</Expr>
+          <Expr>//*:ApplicationResponse/cbc:ProfileID/text()</Expr>
         </Field>
       </Form>
       <Key>
         <Field>
           <Name>Issue date</Name>
-          <Expr>/*:ApplicationResponse/cbc:IssueDate/text()</Expr>
+          <Expr>//*:ApplicationResponse/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Issue time</Name>
-          <Expr>/*:ApplicationResponse/cbc:IssueTime/text()</Expr>
+          <Expr>//*:ApplicationResponse/cbc:IssueTime/text()</Expr>
         </Field>
       </Key>
     </Fields>
     <Note>
-      <Expr>/*:ApplicationResponse/cbc:Note/text()</Expr>
+      <Expr>//*:ApplicationResponse/cbc:Note/text()</Expr>
     </Note>
     <Party>
       <Stakeholders>
-        <Primary block="/*:ApplicationResponse/cac:SenderParty" title="Sender">
+        <Primary block="//*:ApplicationResponse/cac:SenderParty" title="Sender">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:SenderParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -50,7 +50,7 @@
             </DisplayBlock>
           </DisplayBlock>
         </Primary>
-        <Primary block="/*:ApplicationResponse/cac:ReceiverParty" title="Receiver">
+        <Primary block="//*:ApplicationResponse/cac:ReceiverParty" title="Receiver">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ReceiverParty/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -67,7 +67,7 @@
     </Party>
     <Section>
       <Fields>
-        <Table foreach="/*:ApplicationResponse/cac:DocumentResponse" title="Catalogue responses" hasRowDetail="true">
+        <Table foreach="//*:ApplicationResponse/cac:DocumentResponse" title="Catalogue responses" hasRowDetail="true">
           <Field>
             <Name>Response code</Name>
             <Expr>cac:Response/cbc:ResponseCode/text()</Expr>

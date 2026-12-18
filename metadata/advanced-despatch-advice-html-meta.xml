@@ -7,50 +7,50 @@
   </Namespaces>
   <WindowTitle>Advanced Despatch Advice</WindowTitle>
   <PageTitle>Advanced Despatch Advice</PageTitle>
-  <DocumentTitle>/ubl:DespatchAdvice/cbc:ID/text()</DocumentTitle>
+  <DocumentTitle>//ubl:DespatchAdvice/cbc:ID/text()</DocumentTitle>
   <TranslationXmlFile>dictionary-ada.xml</TranslationXmlFile>
   <Section>
     <Fields>
       <Form title="Shipment">
 		<Field>
 		  <Name>GSIN</Name>
-		  <Expr>/ubl:DespatchAdvice/cac:Shipment/cbc:ID[@schemeID="GSIN"]/text()</Expr>
+		  <Expr>//ubl:DespatchAdvice/cac:Shipment/cbc:ID[@schemeID="GSIN"]/text()</Expr>
 		</Field>
 		<Field>
 		  <Name>GINC</Name>
-		  <Expr>/ubl:DespatchAdvice/cac:Shipment/cac:Consignment/cbc:ID[@schemeID="GINC"]/text()</Expr>
+		  <Expr>//ubl:DespatchAdvice/cac:Shipment/cac:Consignment/cbc:ID[@schemeID="GINC"]/text()</Expr>
 		</Field>
 	  </Form>
       <Key>
 		<Field>
 		  <Name translate="true">Issue Date Time</Name>
  	      <DisplayBlock format="singleLine">
-		    <Expr>/ubl:DespatchAdvice/cbc:IssueDate/text()</Expr>
-		    <Expr>/ubl:DespatchAdvice/cbc:IssueTime/text()</Expr>
+		    <Expr>//ubl:DespatchAdvice/cbc:IssueDate/text()</Expr>
+		    <Expr>//ubl:DespatchAdvice/cbc:IssueTime/text()</Expr>
 		  </DisplayBlock>
 		</Field>
 		<Field>
 		  <Name translate="true">Actual Delivery Date Time</Name>
  	      <DisplayBlock format="singleLine">
-		    <Expr>/ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cbc:ActualDeliveryDate/text()</Expr>
-		    <Expr>/ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cbc:ActualDeliveryTime/text()</Expr>
+		    <Expr>//ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cbc:ActualDeliveryDate/text()</Expr>
+		    <Expr>//ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cbc:ActualDeliveryTime/text()</Expr>
 		  </DisplayBlock>
 		</Field>
 		<Field>
 		  <Name translate="true">Estimated Delivery Date Time</Name>
  	      <DisplayBlock format="singleLine">
-		    <Expr>/ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:StartDate/text()</Expr>
-		    <Expr>/ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:StartTime/text()</Expr>
+		    <Expr>//ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:StartDate/text()</Expr>
+		    <Expr>//ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cac:EstimatedDeliveryPeriod/cbc:StartTime/text()</Expr>
 		  </DisplayBlock>
 		</Field>
 	  </Key>
     </Fields>
     <Note>
-	  <Expr>/ubl:DespatchAdvice/cbc:Note/text()</Expr>
+	  <Expr>//ubl:DespatchAdvice/cbc:Note/text()</Expr>
 	</Note>
     <Reference>
       <Data>
-		<Field forEach="/ubl:DespatchAdvice/cac:AdditionalDocumentReference">
+		<Field forEach="//ubl:DespatchAdvice/cac:AdditionalDocumentReference">
 		  <Name>cbc:DocumentType/text()</Name>
 		  <Expr>cbc:ID/text()</Expr>
 		</Field>
@@ -59,7 +59,7 @@
     </Reference>
     <Party>
       <Stakeholders>
-        <Primary block="/ubl:DespatchAdvice/cac:DespatchSupplierParty/cac:Party" title="Supplier / Seller">
+        <Primary block="//ubl:DespatchAdvice/cac:DespatchSupplierParty/cac:Party" title="Supplier / Seller">
 		  <DisplayBlock wrap="cellRow">
   		    <Expr format="bold">cac:Party/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
 		    <Expr>cac:Party/cac:PartyIdentification/cbc:ID[@schemeID="0007"]/text()</Expr>
@@ -77,7 +77,7 @@
 		    <Expr>cac:Party/cac:Contact/cbc:ElectronicMail/text()</Expr>
 		  </DisplayBlock>
 		</Primary>
-        <Primary block="/ubl:DespatchAdvice/cac:DeliveryCustomerParty/cac:Party" title="Customer / Buyer">
+        <Primary block="//ubl:DespatchAdvice/cac:DeliveryCustomerParty/cac:Party" title="Customer / Buyer">
 		  <DisplayBlock wrap="cellRow">
   		    <Expr format="bold">cac:Party/cac:PartyLegalEntity/cbc:RegistrationName/text()</Expr>
 		    <Expr>cac:Party/cac:PartyIdentification/cbc:ID[@schemeID="0007"]/text()</Expr>
@@ -95,7 +95,7 @@
 		    <Expr>cac:Party/cac:Contact/cbc:ElectronicMail/text()</Expr>
 		  </DisplayBlock>
 		</Primary>
-        <Secondary block="/ubl:DespatchAdvice/cac:Shipment/cac:Consignment/cac:CarrierParty" title="Carrier">
+        <Secondary block="//ubl:DespatchAdvice/cac:Shipment/cac:Consignment/cac:CarrierParty" title="Carrier">
 		  <DisplayBlock wrap="cellRow">
   		    <Expr format="bold">cac:CarrierParty/cac:PartyName/cbc:Name/text()</Expr>
   		    <Expr>cac:CarrierParty/cac:PartyIdentification/cbc:ID[@schemeID="0088"]/text()</Expr>
@@ -106,7 +106,7 @@
 		  </DisplayBlock>
 		  </DisplayBlock>
 		</Secondary>
-        <Secondary block="/ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cac:DeliveryLocation" title="Delivery">
+        <Secondary block="//ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cac:DeliveryLocation" title="Delivery">
 		  <DisplayBlock wrap="cellRow">
   		    <Expr format="bold">cac:DeliveryLocation/cbc:Name/text()</Expr>
   		    <Expr>cac:DeliveryLocation/cbc:ID[@schemeID="0007"]/text()</Expr>
@@ -121,7 +121,7 @@
 		    </DisplayBlock>
 		  </DisplayBlock>
 		</Secondary>
-        <Secondary block="/ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cac:Despatch/cac:DespatchAddress" title="Despatch Location">
+        <Secondary block="//ubl:DespatchAdvice/cac:Shipment/cac:Delivery/cac:Despatch/cac:DespatchAddress" title="Despatch Location">
 		  <DisplayBlock wrap="cellRow">
   		    <Expr format="bold">cac:DespatchAddress/cbc:ID/text()</Expr>
   	        <Expr>cac:DespatchAddress/cac:Address/cbc:StreetName/text()</Expr>
@@ -142,7 +142,7 @@
     </Party>
 	<Section>
       <Fields>
-        <Table foreach="/ubl:DespatchAdvice/cac:DespatchLine" title="Lines" hasRowDetail="true">
+        <Table foreach="//ubl:DespatchAdvice/cac:DespatchLine" title="Lines" hasRowDetail="true">
 		  <Field>
 		    <Name translate="true">ID</Name>
   		    <Expr>cbc:ID/text()</Expr>

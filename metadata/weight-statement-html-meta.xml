@@ -7,41 +7,41 @@
   </Namespaces>
   <WindowTitle>Weight Statement</WindowTitle>
   <PageTitle>Weight Statement</PageTitle>
-  <DocumentTitle>/*:WeightStatement/cbc:ID/text()</DocumentTitle>
+  <DocumentTitle>//*:WeightStatement/cbc:ID/text()</DocumentTitle>
   <TranslationXmlFile>dictionary.xml</TranslationXmlFile>
   <Section>
     <Fields>
       <Form title="Weight statement">
         <Field>
           <Name>Type (01 = outbound, 02 = inbound)</Name>
-          <Expr>/*:WeightStatement/cbc:WeightStatementTypeCode/text()</Expr>
+          <Expr>//*:WeightStatement/cbc:WeightStatementTypeCode/text()</Expr>
         </Field>
         <Field>
           <Name>Shipment ID</Name>
           <DisplayBlock format="singleLine">
-            <Expr>/*:WeightStatement/cac:Shipment/cbc:ID/text()</Expr>
-            <Expr as="text">string(/*:WeightStatement/cac:Shipment/cbc:ID/@schemeID)</Expr>
+            <Expr>//*:WeightStatement/cac:Shipment/cbc:ID/text()</Expr>
+            <Expr as="text">string(//*:WeightStatement/cac:Shipment/cbc:ID/@schemeID)</Expr>
           </DisplayBlock>
         </Field>
         <Field>
           <Name>Profile</Name>
-          <Expr>/*:WeightStatement/cbc:ProfileID/text()</Expr>
+          <Expr>//*:WeightStatement/cbc:ProfileID/text()</Expr>
         </Field>
       </Form>
       <Key>
         <Field>
           <Name>Issue date</Name>
-          <Expr>/*:WeightStatement/cbc:IssueDate/text()</Expr>
+          <Expr>//*:WeightStatement/cbc:IssueDate/text()</Expr>
         </Field>
         <Field>
           <Name>Issue time</Name>
-          <Expr>/*:WeightStatement/cbc:IssueTime/text()</Expr>
+          <Expr>//*:WeightStatement/cbc:IssueTime/text()</Expr>
         </Field>
       </Key>
     </Fields>
     <Party>
       <Stakeholders>
-        <Primary block="/*:WeightStatement/cac:SenderParty" title="Sender">
+        <Primary block="//*:WeightStatement/cac:SenderParty" title="Sender">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:SenderParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -68,7 +68,7 @@
             <Expr>cac:SenderParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Primary block="/*:WeightStatement/cac:ReceiverParty" title="Receiver">
+        <Primary block="//*:WeightStatement/cac:ReceiverParty" title="Receiver">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ReceiverParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -95,7 +95,7 @@
             <Expr>cac:ReceiverParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Primary>
-        <Secondary block="/*:WeightStatement/cac:WeighingParty" title="Weighing party">
+        <Secondary block="//*:WeightStatement/cac:WeighingParty" title="Weighing party">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:WeighingParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -123,7 +123,7 @@
             <Expr>cac:WeighingParty/cac:Contact/cbc:ElectronicMail/text()</Expr>
           </DisplayBlock>
         </Secondary>
-        <Secondary block="/*:WeightStatement/cac:ShipperParty" title="Shipper">
+        <Secondary block="//*:WeightStatement/cac:ShipperParty" title="Shipper">
           <DisplayBlock wrap="cellRow">
             <Expr format="bold">cac:ShipperParty/cac:PartyName/cbc:Name/text()</Expr>
             <DisplayBlock format="singleLine">
@@ -150,7 +150,7 @@
     </Party>
     <Section>
       <Fields>
-        <Table foreach="/*:WeightStatement/cac:Shipment/cac:GoodsItem" title="Goods items" hasRowDetail="true">
+        <Table foreach="//*:WeightStatement/cac:Shipment/cac:GoodsItem" title="Goods items" hasRowDetail="true">
           <Field>
             <Name>Line ID</Name>
             <Expr>cbc:ID/text()</Expr>
